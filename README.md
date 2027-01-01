@@ -1,5 +1,5 @@
 ### Setup  
-```
+```sh
 wget -c -O forge.zip "https://maven.minecraftforge.net/net/minecraftforge/forge/1.12.2-14.23.5.2864/forge-1.12.2-14.23.5.2864-installer.jar"
 7z x forge.zip
 
